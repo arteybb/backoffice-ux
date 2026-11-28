@@ -16,6 +16,7 @@ Claude Code then loads it when a task matches, or run `/backoffice-ux`.
 - `references/principles.md`: 14 principles, each with its backend consequence.
 - `references/patterns.md`: interaction patterns by job.
 - `references/journeys.md`: actor framing, journey template, branch probes.
+- `references/scope-expansion.md`: coverage matrix and the capabilities a brief usually forgets.
 - `references/screen-spec.md`: field, action and state tables.
 - `references/domain-and-states.md`: entities, state machines, ledgers, versioned config, invariants.
 - `references/backend-contract.md`: lists, per-row permissions, idempotency, conflicts, errors, realtime, audit.

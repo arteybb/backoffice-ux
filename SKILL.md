@@ -11,14 +11,15 @@ A UI decision is not finished until it names the data and behaviour it needs fro
 
 1. **Frame.** List actors (human roles and system actors), the jobs each does, and the objects they act on. Use the frame table in `references/journeys.md`.
 2. **Journeys.** Write every key job as a journey with decision points and failure branches. Run the branch probes in `references/journeys.md` against each one.
-3. **Shape.** For each step, pick the interaction pattern from `references/patterns.md`. Check the result against `references/principles.md`.
-4. **Spec screens.** Fill the template in `references/screen-spec.md` for every screen, including the full state matrix.
-5. **Model.** Derive entities, enums, state machines and invariants from steps 2 to 4 with `references/domain-and-states.md`.
-6. **Contract.** Map every action to its operation, guard, permission, idempotency, concurrency rule, events and audit entry with `references/backend-contract.md`.
-7. **Hand off.** Assemble the document with `references/handoff-template.md`.
-8. **Review.** Run `references/review.md`. Fix every failed item before handing off.
+3. **Expand.** The brief is a floor, not a ceiling. Build the coverage matrix and run the implied capabilities checklist in `references/scope-expansion.md`. List every addition separately with its reason.
+4. **Shape.** For each step, pick the interaction pattern from `references/patterns.md`. Check the result against `references/principles.md`.
+5. **Spec screens.** Fill the template in `references/screen-spec.md` for every screen, including the full state matrix.
+6. **Model.** Derive entities, enums, state machines and invariants from steps 2 to 5 with `references/domain-and-states.md`.
+7. **Contract.** Map every action to its operation, guard, permission, idempotency, concurrency rule, events and audit entry with `references/backend-contract.md`.
+8. **Hand off.** Assemble the document with `references/handoff-template.md`.
+9. **Review.** Run `references/review.md`. Fix every failed item before handing off.
 
-Small tasks may skip steps. A single screen needs steps 3, 4 and 6. Say which steps you skipped.
+Small tasks may skip steps. A single screen needs steps 4, 5 and 7. Say which steps you skipped.
 
 ## Rules
 
@@ -35,6 +36,7 @@ Small tasks may skip steps. A single screen needs steps 3, 4 and 6. Say which st
 | `references/principles.md` | Shaping or reviewing any screen. 14 principles, each with its backend consequence. |
 | `references/patterns.md` | Choosing how a step should look and behave. Catalogue of patterns with anatomy, required states and backend needs. |
 | `references/journeys.md` | Framing actors and writing journeys. Notation, template, branch probes. |
+| `references/scope-expansion.md` | After the journeys. Coverage matrix and the capabilities a brief usually forgets. |
 | `references/screen-spec.md` | Specifying a screen. Field, action and state tables. |
 | `references/domain-and-states.md` | Turning specs into entities, state machines, ledgers, versioned config and invariants. |
 | `references/backend-contract.md` | Writing the cross-cutting API contract: lists, permissions per row, idempotency, conflicts, errors, realtime, audit. |

@@ -8,6 +8,12 @@ Journeys
 - [ ] Every `✗` says what the person sees and what the system does.
 - [ ] Every data-changing step appears in Ops.
 
+Scope
+- [ ] The coverage matrix exists; every journey step lands on a screen.
+- [ ] Every screen in the brief serves a journey step, or is flagged to cut or merge.
+- [ ] The implied capabilities checklist was run; each item is added, deferred, or marked not needed with a reason.
+- [ ] Additions are listed separately from the brief, each with a reason and a suggested release.
+
 Screens
 - [ ] Every screen has field, action and state tables.
 - [ ] Every badge maps to a listed enum value; every computed number has a formula.

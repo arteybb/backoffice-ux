@@ -21,6 +21,10 @@ Which principles from principles.md shape this product, each with the concrete c
 ## 3. Journeys
 J1..Jn in the journeys.md template, each tagged with its release.
 
+## 3a. Added beyond the brief
+Coverage matrix from scope-expansion.md, then a table:
+| Addition | Reason (journey step, principle or probe) | Suggested release | Status: proposed / accepted / cut |
+
 ## 4. Screens
 S1..Sn in the screen-spec.md format, with field, action and state tables.
 
