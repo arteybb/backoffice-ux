@@ -41,7 +41,7 @@ Rules:
 
 ## Ledgers
 
-Use a ledger for any quantity that people trust: money, points, credit, stock, quota.
+Use a ledger for any quantity that people trust: money, stock, quota, allowances.
 
 - Append-only entries: `id, account, subject_id, delta, balance_before, balance_after, reason (enum), ref_type, ref_id, reverses_entry_id, rule_version_id, idempotency_key, actor, created_at`.
 - Unique `idempotency_key` and unique `(ref_type, ref_id, reason)`.

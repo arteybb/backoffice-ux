@@ -39,7 +39,7 @@ Each principle has a rule, the shape it takes in the UI, what the backend must p
 - **Smell.** History is a free-text "remarks" field.
 
 ## P7. Money and counters are ledgers, never fields
-- **Rule.** Any balance (money, points, credit, stock, quota) changes only through ledger entries. Corrections are compensating entries.
+- **Rule.** Any balance (money, stock, quota, allowances) changes only through ledger entries. Corrections are compensating entries.
 - **UI.** Entry detail shows balance before and after, source, reference and status. A reversed entry stays visible, marked reversed, linked to its reversal.
 - **Backend.** Append-only entries with idempotency key, before/after balances, reference to the cause, and `reverses_entry_id`. See `domain-and-states.md`.
 - **Smell.** An "edit balance" input.

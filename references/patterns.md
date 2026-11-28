@@ -61,7 +61,7 @@ Each pattern lists when to use it, its anatomy, the states it must have, and wha
 - **Backend.** Draft document, immutable versions, diff by group, scheduled `effective_at`, cache purge or push job on publish, version stamped on records created under it.
 
 ### Live calculator
-- **Use when** a rule turns inputs into amounts (fees, rewards, limits, prices).
+- **Use when** a rule turns inputs into amounts (fees, discounts, limits, prices).
 - **Anatomy.** A sample input beside the form and the computed outputs with a one-line explanation of the formula.
 - **Backend.** The same pure function for preview and production, or a preview endpoint.
 

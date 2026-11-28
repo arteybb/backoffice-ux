@@ -14,7 +14,7 @@ Cross-cutting rules every screen relies on. Write them once in the handoff, then
 - Management actions on people also compare rank (an actor cannot act on an equal or higher role).
 
 ## Idempotency
-- `Idempotency-Key` header on every create, decision, scan, transfer, redeem and bulk request.
+- `Idempotency-Key` header on every create, decision, transfer and bulk request.
 - The server stores the key with the result and returns the same result on replay.
 
 ## Concurrency
